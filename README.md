@@ -52,6 +52,22 @@ Projeto prático desenvolvido para simular cenários de ataque de força bruta e
 
 ---
 
+## 🧰 Pré-requisitos
+
+- **VirtualBox** com duas VMs em rede **Host-Only**: **Kali Linux** (atacante) e **Metasploitable 2** (alvo).
+- Ferramentas utilizadas no Kali (já vêm na imagem padrão; caso falte alguma):
+
+```bash
+sudo apt update
+sudo apt install -y medusa hydra enum4linux
+```
+
+- Wordlists usadas nos cenários: [`wordlists/`](./wordlists).
+
+> Todos os comandos devem ser executados **somente nas VMs do laboratório isolado**.
+
+---
+
 ## 📚 Documentação Detalhada por Etapa
 
 1. [Configuração do Ambiente e Reconhecimento (Nmap)](docs/01-configuracao-ambiente.md)
@@ -69,6 +85,14 @@ Projeto prático desenvolvido para simular cenários de ataque de força bruta e
 | **FTP (`vsftpd 2.3.4`)** | `21/tcp` | Medusa (`-M ftp`) | `msfadmin` : `msfadmin` | Login via `ftp 192.168.56.101` (`230 Login successful`) |
 | **Web (`DVWA`)** | `80/tcp` | Hydra (`http-post-form`) | `admin` : `password` | Sessão autenticada via navegador em `/dvwa/index.php` |
 | **SMB (`Samba 3.0.20`)** | `139/445` | Enum4linux + Medusa (`-M smbnt`) | `msfadmin` : `msfadmin` | Listagem de compartilhamentos via `smbclient -L` |
+
+---
+
+## 👤 Autor
+
+**Gabriel Fazio** — [@gabrielffs2](https://github.com/gabrielffs2)
+
+Estudante de cibersegurança na DIO.
 
 ---
 
