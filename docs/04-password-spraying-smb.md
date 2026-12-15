@@ -13,8 +13,8 @@ less enum4_output.txt
 - Grupo de trabalho identificado: `WORKGROUP` (servidor `METASPLOITABLE`).
 - Diversos usuários locais foram enumerados, incluindo `user`, `msfadmin`, `service`, `root`, `postgres`, `ftp`, `tomcat55`, entre outros.
 
-![Informações gerais do Enum4linux](../images/05-enum4linux-info.jpg)
-![Usuários enumerados pelo Enum4linux](../images/06-enum4linux-usuarios.jpg)
+![Informações gerais do Enum4linux](../images/05-enum4linux-info.png)
+![Usuários enumerados pelo Enum4linux](../images/06-enum4linux-usuarios.png)
 
 ## Etapa 2: Preparação das Wordlists de Spraying
 Com base nos usuários válidos enumerados, foi criada uma lista focada de usuários e uma lista reduzida de senhas comuns para simular o *password spraying* (poucas senhas testadas contra vários usuários, evitando bloqueio rápido de conta):
@@ -36,6 +36,8 @@ medusa -h 192.168.56.101 -U smb_users.txt -P senhas_spray.txt -M smbnt -t 2 -T 5
 ACCOUNT FOUND: [smbnt] Host: 192.168.56.101 User: msfadmin Password: msfadmin [SUCCESS (ADMIN$ - Access Allowed)]
 ```
 
+![Password spraying em SMB com Medusa](../images/07-medusa-smb.png)
+
 ## Etapa 4: Validação do Acesso com SMBClient
 Para comprovar o acesso ao serviço SMB, foi feita a listagem dos compartilhamentos disponíveis utilizando a credencial obtida:
 
@@ -44,4 +46,6 @@ smbclient -L //192.168.56.101 -U msfadmin
 ```
 
 Foram listados os compartilhamentos `print$`, `tmp`, `opt`, `IPC$`, `ADMIN$` e `msfadmin`.
+
+![Validação do acesso SMB com smbclient](../images/08-smb-validacao.png)
 

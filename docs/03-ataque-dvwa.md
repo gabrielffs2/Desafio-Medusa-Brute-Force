@@ -16,9 +16,9 @@ hydra -L users.txt -P pass.txt 192.168.56.101 http-post-form "/dvwa/login.php:us
 1 of 1 target successfully completed, 1 valid password found
 ```
 
-![Ataque ao DVWA com Hydra](../images/03-hydra-dvwa.jpg)
+![Ataque ao DVWA com Hydra](../images/03-hydra-dvwa.png)
 
 ## Validação do Acesso
 A credencial encontrada (`admin` / `password`) foi utilizada no navegador em `http://192.168.56.101/dvwa/login.php`, confirmando o acesso autenticado à página inicial (`You have logged in as 'admin'`).
 
-![Validação de acesso no DVWA](../images/04-dvwa-validacao.jpg)
+![Validação de acesso no DVWA](../images/04-dvwa-validacao.png)

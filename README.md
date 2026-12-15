@@ -40,13 +40,14 @@ Projeto prático desenvolvido para simular cenários de ataque de força bruta e
 │   ├── smb_users.txt
 │   └── senhas_spray.txt
 └── images/
-    ├── 01-nmap-scan.jpg
-    ├── 02-medusa-ftp.jpg
-    ├── 03-hydra-dvwa.jpg
-    ├── 04-dvwa-validacao.jpg
-    ├── 05-enum4linux-info.jpg
-    ├── 06-enum4linux-usuarios.jpg
-    └── 07-medusa-smb-validacao.jpg
+    ├── 01-nmap-scan.png
+    ├── 02-medusa-ftp.png
+    ├── 03-hydra-dvwa.png
+    ├── 04-dvwa-validacao.png
+    ├── 05-enum4linux-info.png
+    ├── 06-enum4linux-usuarios.png
+    ├── 07-medusa-smb.png
+    └── 08-smb-validacao.png
 ```
 
 ---

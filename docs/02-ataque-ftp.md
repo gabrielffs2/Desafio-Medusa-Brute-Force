@@ -31,4 +31,4 @@ ftp 192.168.56.101
 ```
 Informando o usuário `msfadmin` e a senha `msfadmin`, o servidor retornou `230 Login successful.` e abriu o prompt interativo `ftp>`.
 
-![Ataque FTP com Medusa e validação](../images/02-medusa-ftp.jpg)
+![Ataque FTP com Medusa e validação](../images/02-medusa-ftp.png)

@@ -17,4 +17,4 @@ nmap -sV -p 21,22,80,445,139 192.168.56.101
 - **139/tcp (`netbios-ssn`):** `Samba smbd 3.X - 4.X (workgroup: WORKGROUP)`
 - **445/tcp (`netbios-ssn`):** `Samba smbd 3.X - 4.X (workgroup: WORKGROUP)`
 
-![Reconhecimento com Nmap](../images/01-nmap-scan.jpg)
+![Reconhecimento com Nmap](../images/01-nmap-scan.png)
